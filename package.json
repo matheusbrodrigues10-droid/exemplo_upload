@@ -1,0 +1,24 @@
+{
+  "name": "exemplo_upload",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matheusbrodrigues10-droid/exemplo_upload.git"
+  },
+  "keywords": [],
+  "author": "Matheus B Rodrigues",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/matheusbrodrigues10-droid/exemplo_upload/issues"
+  },
+  "homepage": "https://github.com/matheusbrodrigues10-droid/exemplo_upload#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "multer": "^2.0.2"
+  }
+}
